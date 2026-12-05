@@ -4,7 +4,12 @@ def sum_even(numbers: list) -> int:
     """
     # TODO (Commit 2): Implement this function
     
-    pass
+    result = 0
+
+    for i in numbers:
+        if i % 2 == 0:
+            result += i
+    return result
 
 class BankAccount:
     """A simple bank account class."""
@@ -36,6 +41,7 @@ class BankAccount:
             return False        
 
     def get_balance(self) -> float:
+        """Return the current balance."""
         # TODO (Commit 3): Return balance
         
         return self.balance
